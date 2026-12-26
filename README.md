@@ -60,5 +60,3 @@ Tap your way through the enemy's defense to win in a heated battle
 
 </div>
 
-## 🔗 Download/Play Link
-[Play the game here](https://play.google.com/store/apps/details?id=com.GamesBond.TapTapFighters&hl=en)
